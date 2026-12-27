@@ -1,0 +1,115 @@
+{
+  "initialCapitalUsd": 1000,
+  "maxPositionPct": 5,
+  "maxOpenPositions": 5,
+  "maxDailyLossPct": 10,
+  "runWindowMinutes": 30,
+  "universe": {
+    "chainId": "solana",
+    "minPoolAgeHours": 24,
+    "minLiquidityUsd": 100000,
+    "minVolume24hUsd": 250000,
+    "allowedQuoteSymbols": ["SOL", "WSOL", "USDC", "USDT"],
+    "excludedSymbols": [
+      "SOL",
+      "WSOL",
+      "USDC",
+      "USDT",
+      "USDCet",
+      "USDTet",
+      "WBTC",
+      "WETH",
+      "BTC",
+      "ETH",
+      "JITOSOL",
+      "MSOL",
+      "BSOL",
+      "JUPSOL",
+      "INF",
+      "STSOL",
+      "JSOL",
+      "BNSOL",
+      "HSOL",
+      "LST",
+      "PYUSD",
+      "USDS",
+      "DAI",
+      "UXD",
+      "USDH",
+      "EURC",
+      "USD1"
+    ],
+    "excludedMints": [
+      "So11111111111111111111111111111111111111112",
+      "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+      "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+    ],
+    "searchQueries": [
+      "pump",
+      "meme",
+      "bonk",
+      "wif",
+      "popcat",
+      "mew",
+      "bome",
+      "wen",
+      "myro",
+      "pnut"
+    ]
+  },
+  "exits": {
+    "stopLossPct": 18,
+    "takeProfitPct": 40,
+    "maxHoldHours": 24,
+    "minLiquidityUsd": 50000,
+    "missingCandleToleranceMinutes": 45
+  },
+  "costs": {
+    "dexFeeBps": 25,
+    "baseSlippageBps": 30,
+    "slippageLiquidityMultiplier": 2,
+    "maxSlippageBps": 1500,
+    "networkBaseFeeUsd": 0.002,
+    "networkPriorityFeeUsd": 0.01,
+    "jupiterQuoteUrl": "https://lite-api.jup.ag/swap/v1/quote",
+    "usdcMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "usdcDecimals": 6
+  },
+  "strategies": {
+    "momentum": {
+      "minPriceChangeH1Pct": 5,
+      "minPriceChangeH6Pct": 0,
+      "volumeAccelMin": 1.5,
+      "minBuysH1": 20
+    },
+    "pullback": {
+      "minPriceChangeH24Pct": 8,
+      "minPriceChangeH6Pct": 2,
+      "maxPullbackH1Pct": -2,
+      "minPullbackH1Pct": -12
+    },
+    "buy_pressure": {
+      "window": "h1",
+      "minBuySellRatio": 1.35,
+      "minBuys": 25,
+      "maxLiquidityChangePct": 15,
+      "minPriceChangeH1Pct": 0
+    },
+    "control": {
+      "defaultSeed": 20261227
+    }
+  },
+  "http": {
+    "geckoMinIntervalMs": 7000,
+    "dexMinIntervalMs": 250,
+    "jupiterMinIntervalMs": 400,
+    "maxRetries": 3,
+    "timeoutMs": 15000
+  }
+}

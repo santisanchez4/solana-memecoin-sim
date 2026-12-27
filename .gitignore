@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+secrets/
+.DS_Store
+data/*.lock
+data/*.tmp
+data/**/*.tmp
+logs/

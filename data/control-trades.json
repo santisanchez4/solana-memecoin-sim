@@ -1,0 +1,80 @@
+[
+  {
+    "id": "control:5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9:2026-12-27T05:00:00.000Z",
+    "wallet": "control",
+    "pairAddress": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+    "baseMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "symbol": "BONK",
+    "qty": 25974025.974025972,
+    "sizeUsd": 50,
+    "entryMid": 0.000001925,
+    "entryFill": 0.0000019316910597988613,
+    "openedAt": "2026-12-27T05:16:22.655Z",
+    "openedAtMs": 1798348582655,
+    "windowId": "2026-12-27T05:00:00.000Z",
+    "lastProcessedCandleTs": 1798348582,
+    "lastPriceUsd": 0.000001925,
+    "lastLiquidityUsd": 210139.12,
+    "entryCosts": {
+      "dexFeeUsd": 0.125,
+      "slippageUsd": 0.17379376100937322,
+      "slippageBps": 34.75875220187464,
+      "networkUsd": 0.012,
+      "totalUsd": 0.3107937610093732,
+      "source": "jupiter"
+    },
+    "status": "open"
+  },
+  {
+    "id": "control:2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd:2026-12-27T05:00:00.000Z",
+    "wallet": "control",
+    "pairAddress": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+    "baseMint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "symbol": "PUMP",
+    "qty": 16196.954972465177,
+    "sizeUsd": 50,
+    "entryMid": 0.003087,
+    "entryFill": 0.0030962763269600665,
+    "openedAt": "2026-12-27T05:16:22.655Z",
+    "openedAtMs": 1798348582655,
+    "windowId": "2026-12-27T05:00:00.000Z",
+    "lastProcessedCandleTs": 1798348582,
+    "lastPriceUsd": 0.003087,
+    "lastLiquidityUsd": 20140980.25,
+    "entryCosts": {
+      "dexFeeUsd": 0.125,
+      "slippageUsd": 0.15024825008206838,
+      "slippageBps": 30.049650016413676,
+      "networkUsd": 0.012,
+      "totalUsd": 0.2872482500820684,
+      "source": "jupiter"
+    },
+    "status": "open"
+  },
+  {
+    "id": "control:6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV:2026-12-27T05:00:00.000Z",
+    "wallet": "control",
+    "pairAddress": "6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV",
+    "baseMint": "FeAQaPgYiaAHnHbuSfGqVFF8eao5hTgwjXdzmSfbMTw3",
+    "symbol": "MEME",
+    "qty": 77808.9013383131,
+    "sizeUsd": 50,
+    "entryMid": 0.0006426,
+    "entryFill": 0.0007389899999999999,
+    "openedAt": "2026-12-27T05:16:22.655Z",
+    "openedAtMs": 1798348582655,
+    "windowId": "2026-12-27T05:00:00.000Z",
+    "lastProcessedCandleTs": 1798348582,
+    "lastPriceUsd": 0.0006426,
+    "lastLiquidityUsd": 64106903.2,
+    "entryCosts": {
+      "dexFeeUsd": 0.125,
+      "slippageUsd": 7.5,
+      "slippageBps": 1500,
+      "networkUsd": 0.012,
+      "totalUsd": 7.637,
+      "source": "jupiter"
+    },
+    "status": "open"
+  }
+]
