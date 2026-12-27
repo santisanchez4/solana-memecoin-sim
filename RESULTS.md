@@ -7,7 +7,7 @@ Dinero ficticio. Cada cartera arranca con 1000 USD. No es asesoramiento financie
 | momentum | 0 | 0 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | 0.00% |
 | pullback | 0 | 0 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | 0.00% |
 | buy_pressure | 0 | 0 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | 0.00% |
-| control | 0 | 3 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | -0.82% |
+| control | 0 | 3 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | -0.78% |
 
 ## Comparativa contra el grupo de control
 
