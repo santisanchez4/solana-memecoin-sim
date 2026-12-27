@@ -1,60 +1,60 @@
 {
   "version": 1,
   "createdAt": "2026-12-27T00:00:00.000Z",
-  "updatedAt": "2026-12-27T05:28:39.684Z",
+  "updatedAt": "2026-12-27T11:57:58.370Z",
   "controlSeed": 20261227,
-  "controlRngState": 1219991370,
-  "lastRunWindowId": "2026-12-27T05:00:00.000Z",
+  "controlRngState": 588155700,
+  "lastRunWindowId": "2026-12-27T11:30:00.000Z",
   "wallets": {
     "momentum": {
-      "cashUsd": 1000,
-      "equityUsd": 1000,
+      "cashUsd": 949.6667740100103,
+      "equityUsd": 999.6667740100103,
       "dayStartEquityUsd": 1000,
       "dayKey": "2026-12-27",
-      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+      "lastEntryWindowId": "2026-12-27T11:30:00.000Z"
     },
     "pullback": {
       "cashUsd": 1000,
       "equityUsd": 1000,
       "dayStartEquityUsd": 1000,
       "dayKey": "2026-12-27",
-      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+      "lastEntryWindowId": "2026-12-27T11:30:00.000Z"
     },
     "buy_pressure": {
-      "cashUsd": 1000,
-      "equityUsd": 1000,
+      "cashUsd": 899.4190093116882,
+      "equityUsd": 999.4190093116882,
       "dayStartEquityUsd": 1000,
       "dayKey": "2026-12-27",
-      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+      "lastEntryWindowId": "2026-12-27T11:30:00.000Z"
     },
     "control": {
-      "cashUsd": 841.7649579889087,
-      "equityUsd": 992.1949343972631,
+      "cashUsd": 741.8423122661698,
+      "equityUsd": 992.2622993647086,
       "dayStartEquityUsd": 1000,
       "dayKey": "2026-12-27",
-      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+      "lastEntryWindowId": "2026-12-27T11:30:00.000Z"
     }
   },
   "liquiditySnapshots": {
     "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd": {
-      "ts": 1798349319684,
-      "liquidityUsd": 20140904.57
+      "ts": 1798372678370,
+      "liquidityUsd": 20339143.12
     },
     "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": {
-      "ts": 1798349319684,
-      "liquidityUsd": 210133.71
+      "ts": 1798372678370,
+      "liquidityUsd": 209395.36
     },
     "6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV": {
-      "ts": 1798349319684,
-      "liquidityUsd": 64106903.2
+      "ts": 1798372678370,
+      "liquidityUsd": 64106915.99
     },
     "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": {
-      "ts": 1798349319684,
-      "liquidityUsd": 100080.64
+      "ts": 1798372678370,
+      "liquidityUsd": 108164.26
     },
     "5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2": {
-      "ts": 1798349319684,
-      "liquidityUsd": 3140188.04
+      "ts": 1798372678370,
+      "liquidityUsd": 3167350.37
     },
     "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy": {
       "ts": 1798349319684,
@@ -65,18 +65,31 @@
       "liquidityUsd": 1089637.35
     },
     "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": {
-      "ts": 1798349319684,
-      "liquidityUsd": 428340.18
+      "ts": 1798372678370,
+      "liquidityUsd": 419964.5
     },
     "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez": {
-      "ts": 1798349319684,
-      "liquidityUsd": 381415.69
+      "ts": 1798372678370,
+      "liquidityUsd": 364713.4
+    },
+    "Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP": {
+      "ts": 1798372678370,
+      "liquidityUsd": 1713459.03
+    },
+    "AnRW4mrwipeJPsW7ewxXvP9DyNM9yASud26hALuhkgV1": {
+      "ts": 1798372678370,
+      "liquidityUsd": 1227712.58
     }
   },
   "processedOpenIds": [
     "control:5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9:2026-12-27T05:00:00.000Z",
     "control:2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd:2026-12-27T05:00:00.000Z",
-    "control:6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV:2026-12-27T05:00:00.000Z"
+    "control:6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV:2026-12-27T05:00:00.000Z",
+    "momentum:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-27T11:30:00.000Z",
+    "buy_pressure:Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP:2026-12-27T11:30:00.000Z",
+    "buy_pressure:AnRW4mrwipeJPsW7ewxXvP9DyNM9yASud26hALuhkgV1:2026-12-27T11:30:00.000Z",
+    "control:HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez:2026-12-27T11:30:00.000Z",
+    "control:AnRW4mrwipeJPsW7ewxXvP9DyNM9yASud26hALuhkgV1:2026-12-27T11:30:00.000Z"
   ],
   "processedCloseIds": []
 }

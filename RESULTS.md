@@ -4,10 +4,10 @@ Dinero ficticio. Cada cartera arranca con 1000 USD. No es asesoramiento financie
 
 | Cartera | Cerrados | Abiertos | P&L bruto | Costos | P&L neto | Win rate | Profit factor | Ganancia prom. | Pérdida prom. | Max DD | Retorno |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| momentum | 0 | 0 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | 0.00% |
+| momentum | 0 | 1 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.03% | -0.03% |
 | pullback | 0 | 0 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | 0.00% |
-| buy_pressure | 0 | 0 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | 0.00% |
-| control | 0 | 3 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | -0.78% |
+| buy_pressure | 0 | 2 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.06% | -0.06% |
+| control | 0 | 5 | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | sin datos | 0.00% | -0.77% |
 
 ## Comparativa contra el grupo de control
 
