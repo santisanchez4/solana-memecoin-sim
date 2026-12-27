@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-27T00:00:00.000Z",
+  "updatedAt": "2026-12-27T05:16:33.635Z",
+  "controlSeed": 20261227,
+  "controlRngState": 1219991370,
+  "lastRunWindowId": "2026-12-27T05:00:00.000Z",
+  "wallets": {
+    "momentum": {
+      "cashUsd": 1000,
+      "equityUsd": 1000,
+      "dayStartEquityUsd": 1000,
+      "dayKey": "2026-12-27",
+      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+    },
+    "pullback": {
+      "cashUsd": 1000,
+      "equityUsd": 1000,
+      "dayStartEquityUsd": 1000,
+      "dayKey": "2026-12-27",
+      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+    },
+    "buy_pressure": {
+      "cashUsd": 1000,
+      "equityUsd": 1000,
+      "dayStartEquityUsd": 1000,
+      "dayKey": "2026-12-27",
+      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+    },
+    "control": {
+      "cashUsd": 841.7649579889087,
+      "equityUsd": 991.7649579889087,
+      "dayStartEquityUsd": 1000,
+      "dayKey": "2026-12-27",
+      "lastEntryWindowId": "2026-12-27T05:00:00.000Z"
+    }
+  },
+  "liquiditySnapshots": {
+    "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd": {
+      "ts": 1798348593635,
+      "liquidityUsd": 20140980.25
+    },
+    "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": {
+      "ts": 1798348593635,
+      "liquidityUsd": 210139.12
+    },
+    "6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV": {
+      "ts": 1798348593635,
+      "liquidityUsd": 64106903.2
+    }
+  },
+  "processedOpenIds": [
+    "control:5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9:2026-12-27T05:00:00.000Z",
+    "control:2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd:2026-12-27T05:00:00.000Z",
+    "control:6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV:2026-12-27T05:00:00.000Z"
+  ],
+  "processedCloseIds": []
+}
