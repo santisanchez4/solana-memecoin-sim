@@ -12,9 +12,9 @@
     "openedAt": "2026-12-27T05:16:22.655Z",
     "openedAtMs": 1798348582655,
     "windowId": "2026-12-27T05:00:00.000Z",
-    "lastProcessedCandleTs": 1798424160,
-    "lastPriceUsd": 0.0000018967510068284968,
-    "lastLiquidityUsd": 207697.74,
+    "lastProcessedCandleTs": 1798434960,
+    "lastPriceUsd": 0.0000018733111062371902,
+    "lastLiquidityUsd": 202724.4,
     "entryCosts": {
       "dexFeeUsd": 0.125,
       "slippageUsd": 0.17379376100937322,
@@ -23,7 +23,22 @@
       "totalUsd": 0.3107937610093732,
       "source": "jupiter"
     },
-    "status": "open"
+    "status": "closed",
+    "exitMid": 0.0000018733111062371902,
+    "exitFill": 0.0000018667671050182962,
+    "closedAt": "2026-12-28T10:09:19.814Z",
+    "closeReason": "max_hold",
+    "exitCosts": {
+      "dexFeeUsd": 0.12164357832709027,
+      "slippageUsd": 0.16997405763360732,
+      "slippageBps": 34.932805325851255,
+      "networkUsd": 0.012,
+      "totalUsd": 0.3036176359606976,
+      "source": "historical_liquidity"
+    },
+    "grossPnlUsd": -1.3425686691638972,
+    "costsUsd": 0.6144113969700709,
+    "netPnlUsd": -1.9569800661339678
   },
   {
     "id": "control:2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd:2026-12-27T05:00:00.000Z",
@@ -38,9 +53,9 @@
     "openedAt": "2026-12-27T05:16:22.655Z",
     "openedAtMs": 1798348582655,
     "windowId": "2026-12-27T05:00:00.000Z",
-    "lastProcessedCandleTs": 1798424160,
-    "lastPriceUsd": 0.0032553958249268416,
-    "lastLiquidityUsd": 20668906.36,
+    "lastProcessedCandleTs": 1798434960,
+    "lastPriceUsd": 0.0032250080201984793,
+    "lastLiquidityUsd": 20055734.77,
     "entryCosts": {
       "dexFeeUsd": 0.125,
       "slippageUsd": 0.15024825008206838,
@@ -49,7 +64,22 @@
       "totalUsd": 0.2872482500820684,
       "source": "jupiter"
     },
-    "status": "open"
+    "status": "closed",
+    "exitMid": 0.0032250080201984793,
+    "exitFill": 0.003215316915909175,
+    "closedAt": "2026-12-28T10:09:19.814Z",
+    "closeReason": "max_hold",
+    "exitCosts": {
+      "dexFeeUsd": 0.1305882742224846,
+      "slippageUsd": 0.156966379807321,
+      "slippageBps": 30.0498610502915,
+      "networkUsd": 0.012,
+      "totalUsd": 0.29955465402980563,
+      "source": "historical_liquidity"
+    },
+    "grossPnlUsd": 2.2353096889938353,
+    "costsUsd": 0.5868029041118741,
+    "netPnlUsd": 1.6485067848819615
   },
   {
     "id": "control:6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV:2026-12-27T05:00:00.000Z",
@@ -228,9 +258,9 @@
     "openedAt": "2026-12-27T17:58:02.668Z",
     "openedAtMs": 1798394282668,
     "windowId": "2026-12-27T17:30:00.000Z",
-    "lastProcessedCandleTs": 1798424160,
-    "lastPriceUsd": 0.11177483873420388,
-    "lastLiquidityUsd": 2710419.68,
+    "lastProcessedCandleTs": 1798452480,
+    "lastPriceUsd": 0.10649638275178464,
+    "lastLiquidityUsd": 2626799.22,
     "entryCosts": {
       "dexFeeUsd": 0.1239986068763285,
       "slippageUsd": 0.15051631760451736,
@@ -295,9 +325,9 @@
     "openedAt": "2026-12-27T22:03:35.730Z",
     "openedAtMs": 1798409015730,
     "windowId": "2026-12-27T22:00:00.000Z",
-    "lastProcessedCandleTs": 1798424160,
-    "lastPriceUsd": 0.010526735761415957,
-    "lastLiquidityUsd": 2375889.97,
+    "lastProcessedCandleTs": 1798452480,
+    "lastPriceUsd": 0.01031606376149395,
+    "lastLiquidityUsd": 2333408.8,
     "entryCosts": {
       "dexFeeUsd": 0.1157242137151566,
       "slippageUsd": 0.1406570115371642,
@@ -321,15 +351,67 @@
     "openedAt": "2026-12-28T02:17:38.150Z",
     "openedAtMs": 1798424258150,
     "windowId": "2026-12-28T02:00:00.000Z",
-    "lastProcessedCandleTs": 1798424258,
-    "lastPriceUsd": 88.52,
-    "lastLiquidityUsd": 406280.78,
+    "lastProcessedCandleTs": 1798452420,
+    "lastPriceUsd": 88.59226309607817,
+    "lastLiquidityUsd": 407216.04,
     "entryCosts": {
       "dexFeeUsd": 0.11398419932990878,
       "slippageUsd": 0.29139565672041123,
       "slippageBps": 63.911414571815726,
       "networkUsd": 0.012,
       "totalUsd": 0.41737985605032,
+      "source": "jupiter"
+    },
+    "status": "open"
+  },
+  {
+    "id": "control:Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr:2026-12-28T10:00:00.000Z",
+    "wallet": "control",
+    "pairAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+    "baseMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+    "symbol": "CLAUDIA",
+    "qty": 6949.209878571096,
+    "sizeUsd": 45.33664524779783,
+    "entryMid": 0.006524,
+    "entryFill": 0.006545093216245644,
+    "openedAt": "2026-12-28T10:09:19.814Z",
+    "openedAtMs": 1798452559814,
+    "windowId": "2026-12-28T10:00:00.000Z",
+    "lastProcessedCandleTs": 1798452559,
+    "lastPriceUsd": 0.006524,
+    "lastLiquidityUsd": 388868.15,
+    "entryCosts": {
+      "dexFeeUsd": 0.11334161311949459,
+      "slippageUsd": 0.14658118670506093,
+      "slippageBps": 32.33172324592785,
+      "networkUsd": 0.012,
+      "totalUsd": 0.27192279982455553,
+      "source": "jupiter"
+    },
+    "status": "open"
+  },
+  {
+    "id": "control:Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP:2026-12-28T10:00:00.000Z",
+    "wallet": "control",
+    "pairAddress": "Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP",
+    "baseMint": "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump",
+    "symbol": "UGR",
+    "qty": 46.210014522268715,
+    "sizeUsd": 45.33664524779783,
+    "entryMid": 0.9811,
+    "entryFill": 0.9840873848843656,
+    "openedAt": "2026-12-28T10:09:19.814Z",
+    "openedAtMs": 1798452559814,
+    "windowId": "2026-12-28T10:00:00.000Z",
+    "lastProcessedCandleTs": 1798452559,
+    "lastPriceUsd": 0.9811,
+    "lastLiquidityUsd": 2017915.36,
+    "entryCosts": {
+      "dexFeeUsd": 0.11334161311949459,
+      "slippageUsd": 0.1380470988901418,
+      "slippageBps": 30.449341396041486,
+      "networkUsd": 0.012,
+      "totalUsd": 0.2633887120096364,
       "source": "jupiter"
     },
     "status": "open"
