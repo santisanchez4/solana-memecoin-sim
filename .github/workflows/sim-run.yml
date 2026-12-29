@@ -1,8 +1,6 @@
 name: sim-run
 
 on:
-  schedule:
-    - cron: "13,43 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -17,6 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Alinear con el tip actual de main
+        run: |
+          git fetch origin main
+          git checkout -B main origin/main
+          echo "HEAD=$(git rev-parse HEAD)"
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -33,5 +38,10 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "chore: actualizar simulación y RESULTS.md"
-            git push
+            git fetch origin main
+            if ! git merge-base --is-ancestor origin/main HEAD; then
+              echo "main avanzó durante la corrida; no se reescribe el estado de la simulación"
+              exit 1
+            fi
+            git push origin HEAD:main
           fi
