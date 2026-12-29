@@ -18,3 +18,4 @@
 {"windowId":"2026-12-29T00:30:00.000Z","at":"2026-12-29T00:30:45.026Z","opened":[],"closed":[],"skipped":["pullback PUNCH: ya hay una posición abierta en ese token"],"notes":[],"candidates":15}
 {"windowId":"2026-12-29T00:30:00.000Z","at":"2026-12-29T00:36:51.029Z","opened":[],"closed":[],"skipped":["momentum: entradas ya hechas en 2026-12-29T00:30:00.000Z","pullback: entradas ya hechas en 2026-12-29T00:30:00.000Z","buy_pressure: entradas ya hechas en 2026-12-29T00:30:00.000Z","control: entradas ya hechas en 2026-12-29T00:30:00.000Z"],"notes":[],"candidates":14}
 {"windowId":"2026-12-29T01:00:00.000Z","at":"2026-12-29T01:00:46.977Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":14}
+{"windowId":"2026-12-29T01:30:00.000Z","at":"2026-12-29T01:30:44.867Z","opened":[],"closed":[],"skipped":["momentum PUNCH: ya hay una posición abierta en ese token"],"notes":[],"candidates":16}
