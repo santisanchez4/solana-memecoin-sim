@@ -25,3 +25,4 @@
 {"windowId":"2026-12-29T03:30:00.000Z","at":"2026-12-29T03:30:44.363Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":15}
 {"windowId":"2026-12-29T04:00:00.000Z","at":"2026-12-29T04:00:43.210Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":15}
 {"windowId":"2026-12-29T04:30:00.000Z","at":"2026-12-29T04:30:50.539Z","opened":[],"closed":[],"skipped":[],"notes":["GeckoTerminal OHLCV falló para 4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama: HTTP 429 en https://api.geckoterminal.com/api/v2/networks/solana/pools/4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama/ohlcv/minute?aggregate=1&limit=1000&currency=usd"],"candidates":16}
+{"windowId":"2026-12-29T05:00:00.000Z","at":"2026-12-29T05:00:48.580Z","opened":["momentum:Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN:2026-12-29T05:00:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":16}
