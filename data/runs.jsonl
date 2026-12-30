@@ -85,3 +85,4 @@
 {"windowId":"2026-12-30T10:00:00.000Z","at":"2026-12-30T10:00:52.329Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":18}
 {"windowId":"2026-12-30T10:30:00.000Z","at":"2026-12-30T10:30:45.571Z","opened":["control:5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2:2026-12-30T10:30:00.000Z"],"closed":["control:Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp:2026-12-29T10:30:00.000Z:max_hold"],"skipped":[],"notes":[],"candidates":18}
 {"windowId":"2026-12-30T11:00:00.000Z","at":"2026-12-30T11:00:45.722Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":17}
+{"windowId":"2026-12-30T11:30:00.000Z","at":"2026-12-30T11:30:42.954Z","opened":["pullback:BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1:2026-12-30T11:30:00.000Z"],"closed":["pullback:DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha:2026-12-29T11:00:00.000Z:max_hold","pullback:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-30T08:00:00.000Z:take_profit"],"skipped":[],"notes":[],"candidates":14}
