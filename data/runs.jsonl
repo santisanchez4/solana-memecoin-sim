@@ -93,3 +93,4 @@
 {"windowId":"2026-12-30T14:00:00.000Z","at":"2026-12-30T14:00:59.437Z","opened":["control:Dr4SV2shW6o4NW7HHEPXzTQ4yWQPxgBTAihTguF5gJCs:2026-12-30T14:00:00.000Z"],"closed":["control:4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1:2026-12-30T07:00:00.000Z:stop_loss"],"skipped":[],"notes":[],"candidates":16}
 {"windowId":"2026-12-30T14:30:00.000Z","at":"2026-12-30T14:30:46.289Z","opened":[],"closed":[],"skipped":["pullback AGENC: ya hay una posición abierta en ese token"],"notes":[],"candidates":15}
 {"windowId":"2026-12-30T15:00:00.000Z","at":"2026-12-30T15:00:44.890Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":16}
+{"windowId":"2026-12-30T15:30:00.000Z","at":"2026-12-30T15:30:43.703Z","opened":["momentum:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-30T15:30:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":19}
