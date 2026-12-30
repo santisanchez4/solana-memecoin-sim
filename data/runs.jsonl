@@ -82,3 +82,4 @@
 {"windowId":"2026-12-30T08:30:00.000Z","at":"2026-12-30T08:31:06.750Z","opened":[],"closed":[],"skipped":[],"notes":["GeckoTerminal discovery falló (https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?duration=24h&include=base_token): HTTP 429 en https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?duration=24h&include=base_token"],"candidates":15}
 {"windowId":"2026-12-30T09:00:00.000Z","at":"2026-12-30T09:01:01.759Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":17}
 {"windowId":"2026-12-30T09:30:00.000Z","at":"2026-12-30T09:30:45.804Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":17}
+{"windowId":"2026-12-30T10:00:00.000Z","at":"2026-12-30T10:00:52.329Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":18}
