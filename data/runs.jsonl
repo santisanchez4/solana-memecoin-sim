@@ -83,3 +83,4 @@
 {"windowId":"2026-12-30T09:00:00.000Z","at":"2026-12-30T09:01:01.759Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":17}
 {"windowId":"2026-12-30T09:30:00.000Z","at":"2026-12-30T09:30:45.804Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":17}
 {"windowId":"2026-12-30T10:00:00.000Z","at":"2026-12-30T10:00:52.329Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":18}
+{"windowId":"2026-12-30T10:30:00.000Z","at":"2026-12-30T10:30:45.571Z","opened":["control:5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2:2026-12-30T10:30:00.000Z"],"closed":["control:Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp:2026-12-29T10:30:00.000Z:max_hold"],"skipped":[],"notes":[],"candidates":18}
