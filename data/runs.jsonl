@@ -141,3 +141,4 @@
 {"windowId":"2026-12-31T14:00:00.000Z","at":"2026-12-31T14:00:46.189Z","opened":[],"closed":[],"skipped":["pullback THREE: ya hay una posición abierta en ese token"],"notes":[],"candidates":14}
 {"windowId":"2026-12-31T14:30:00.000Z","at":"2026-12-31T14:30:44.625Z","opened":["pullback:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-31T14:30:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":15}
 {"windowId":"2026-12-31T15:00:00.000Z","at":"2026-12-31T15:00:45.185Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":13}
+{"windowId":"2026-12-31T15:30:00.000Z","at":"2026-12-31T15:30:45.353Z","opened":["pullback:HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez:2026-12-31T15:30:00.000Z"],"closed":["pullback:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-31T14:30:00.000Z:stop_loss"],"skipped":["pullback THREE: ya hay una posición abierta en ese token"],"notes":[],"candidates":14}
