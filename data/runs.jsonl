@@ -110,3 +110,4 @@
 {"windowId":"2026-12-30T22:30:00.000Z","at":"2026-12-30T22:30:44.071Z","opened":[],"closed":[],"skipped":["pullback AGENC: ya hay una posición abierta en ese token"],"notes":[],"candidates":24}
 {"windowId":"2026-12-30T23:00:00.000Z","at":"2026-12-30T23:00:42.484Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":20}
 {"windowId":"2026-12-30T23:30:00.000Z","at":"2026-12-30T23:30:44.809Z","opened":["control:Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr:2026-12-30T23:30:00.000Z"],"closed":["pullback:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-29T23:00:00.000Z:max_hold","control:2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C:2026-12-29T23:00:00.000Z:max_hold"],"skipped":[],"notes":[],"candidates":21}
+{"windowId":"2026-12-31T00:00:00.000Z","at":"2026-12-31T00:00:43.711Z","opened":["pullback:5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z:2026-12-31T00:00:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":19}
