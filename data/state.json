@@ -1,56 +1,56 @@
 {
   "version": 1,
   "createdAt": "2026-12-27T00:00:00.000Z",
-  "updatedAt": "2026-12-31T17:00:44.660Z",
+  "updatedAt": "2026-12-31T17:30:52.550Z",
   "controlSeed": 20261227,
   "controlRngState": 3995522538,
-  "lastRunWindowId": "2026-12-31T17:00:00.000Z",
+  "lastRunWindowId": "2026-12-31T17:30:00.000Z",
   "wallets": {
     "momentum": {
-      "cashUsd": 727.9042972081966,
-      "equityUsd": 893.3438578421287,
+      "cashUsd": 682.8335029463766,
+      "equityUsd": 895.793434291527,
       "dayStartEquityUsd": 914.6794349817707,
       "dayKey": "2026-12-31",
-      "lastEntryWindowId": "2026-12-31T17:00:00.000Z"
+      "lastEntryWindowId": "2026-12-31T17:30:00.000Z"
     },
     "pullback": {
-      "cashUsd": 774.6368501101059,
-      "equityUsd": 962.8618909077139,
+      "cashUsd": 816.4955337166905,
+      "equityUsd": 959.0590070066868,
       "dayStartEquityUsd": 1019.9625036131033,
       "dayKey": "2026-12-31",
-      "lastEntryWindowId": "2026-12-31T17:00:00.000Z"
+      "lastEntryWindowId": "2026-12-31T17:30:00.000Z"
     },
     "buy_pressure": {
       "cashUsd": 617.7985807239268,
-      "equityUsd": 841.441227919155,
+      "equityUsd": 841.766186719251,
       "dayStartEquityUsd": 849.1748240740241,
       "dayKey": "2026-12-31",
-      "lastEntryWindowId": "2026-12-31T17:00:00.000Z"
+      "lastEntryWindowId": "2026-12-31T17:30:00.000Z"
     },
     "control": {
       "cashUsd": 665.2937142375966,
-      "equityUsd": 892.6403921721395,
+      "equityUsd": 891.6952410368051,
       "dayStartEquityUsd": 896.3679413882122,
       "dayKey": "2026-12-31",
-      "lastEntryWindowId": "2026-12-31T17:00:00.000Z"
+      "lastEntryWindowId": "2026-12-31T17:30:00.000Z"
     }
   },
   "liquiditySnapshots": {
     "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd": {
-      "ts": 1798734646521,
-      "liquidityUsd": 21756672.31
+      "ts": 1798738252550,
+      "liquidityUsd": 21805444.23
     },
     "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": {
       "ts": 1798705840155,
       "liquidityUsd": 229903.63
     },
     "6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV": {
-      "ts": 1798736444660,
+      "ts": 1798738252550,
       "liquidityUsd": 64106888.95
     },
     "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": {
-      "ts": 1798736444660,
-      "liquidityUsd": 128311.89
+      "ts": 1798738252550,
+      "liquidityUsd": 131367.45
     },
     "5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2": {
       "ts": 1798705840155,
@@ -65,12 +65,12 @@
       "liquidityUsd": 951476.89
     },
     "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": {
-      "ts": 1798736444660,
-      "liquidityUsd": 383080.74
+      "ts": 1798738252550,
+      "liquidityUsd": 381744.14
     },
     "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez": {
-      "ts": 1798736444660,
-      "liquidityUsd": 316376.88
+      "ts": 1798738252550,
+      "liquidityUsd": 318379.18
     },
     "Ai7872WYd1pKi636EWKpHUibM6cfWK9vvBN9WVA7ireP": {
       "ts": 1798545644872,
@@ -105,16 +105,16 @@
       "liquidityUsd": 2602683.33
     },
     "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": {
-      "ts": 1798736444660,
-      "liquidityUsd": 2592631.75
+      "ts": 1798738252550,
+      "liquidityUsd": 2564036.89
     },
     "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL": {
       "ts": 1798409015730,
       "liquidityUsd": 112131.33
     },
     "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama": {
-      "ts": 1798736444660,
-      "liquidityUsd": 1921534.51
+      "ts": 1798738252550,
+      "liquidityUsd": 1911089.73
     },
     "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": {
       "ts": 1798669844071,
@@ -129,8 +129,8 @@
       "liquidityUsd": 1920761.89
     },
     "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": {
-      "ts": 1798736444660,
-      "liquidityUsd": 241464.83
+      "ts": 1798738252550,
+      "liquidityUsd": 234642.62
     },
     "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": {
       "ts": 1798531246315,
@@ -201,16 +201,16 @@
       "liquidityUsd": 8718769.06
     },
     "Dr4SV2shW6o4NW7HHEPXzTQ4yWQPxgBTAihTguF5gJCs": {
-      "ts": 1798736444660,
-      "liquidityUsd": 624015.26
+      "ts": 1798738252550,
+      "liquidityUsd": 626502.39
     },
     "8AW7UaDsPZCshkAXVn2uGvLixZHZy9dHgKc43rVHnCPt": {
       "ts": 1798572645413,
       "liquidityUsd": 190452.3
     },
     "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ": {
-      "ts": 1798736444660,
-      "liquidityUsd": 167984.31
+      "ts": 1798738252550,
+      "liquidityUsd": 165468.99
     },
     "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1": {
       "ts": 1798684243080,
@@ -237,8 +237,8 @@
       "liquidityUsd": 2769358.46
     },
     "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo": {
-      "ts": 1798736444660,
-      "liquidityUsd": 2058228.55
+      "ts": 1798738252550,
+      "liquidityUsd": 2053323.19
     },
     "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": {
       "ts": 1798646460536,
@@ -249,8 +249,8 @@
       "liquidityUsd": 969258.53
     },
     "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i": {
-      "ts": 1798736444660,
-      "liquidityUsd": 545752.24
+      "ts": 1798738252550,
+      "liquidityUsd": 537962.49
     },
     "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg": {
       "ts": 1798713045056,
@@ -265,8 +265,8 @@
       "liquidityUsd": 2879633.53
     },
     "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z": {
-      "ts": 1798736444660,
-      "liquidityUsd": 194185.21
+      "ts": 1798738252550,
+      "liquidityUsd": 192774.31
     },
     "6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa": {
       "ts": 1798689643403,
@@ -277,8 +277,8 @@
       "liquidityUsd": 102110.57
     },
     "5oKPr4jaMPmbXpojYAi4BEuAd8D8joxV8FQkwxUKuLqJ": {
-      "ts": 1798736444660,
-      "liquidityUsd": 181467.73
+      "ts": 1798738252550,
+      "liquidityUsd": 183673.19
     },
     "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y": {
       "ts": 1798705840155,
@@ -293,12 +293,20 @@
       "liquidityUsd": 5298258.63
     },
     "D4bQ9yE4K36H89LxLn4scYBcE8XY57Pj8gbMkfEAK6G4": {
-      "ts": 1798736444660,
+      "ts": 1798738252550,
       "liquidityUsd": 34157625.28
     },
     "6mcEfyXo1FoE2858ggKHkfmfFsfgj5S3uZfjxAQe93Go": {
       "ts": 1798736444660,
       "liquidityUsd": 135042.02
+    },
+    "4Ksz6X1bR3rDEFeFL9vZ17pUcbsHfmY1XB2r93AhmM6C": {
+      "ts": 1798738252550,
+      "liquidityUsd": 2371602.6
+    },
+    "HNe6eKCfkk71DSLMY45o9bTwW5tQ9zmxP5rjgudv9pXi": {
+      "ts": 1798738252550,
+      "liquidityUsd": 430803.2
     }
   },
   "processedOpenIds": [
@@ -424,7 +432,8 @@
     "pullback:2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd:2026-12-31T13:30:00.000Z",
     "pullback:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-31T14:30:00.000Z",
     "pullback:HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez:2026-12-31T15:30:00.000Z",
-    "momentum:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-31T16:30:00.000Z"
+    "momentum:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-31T16:30:00.000Z",
+    "momentum:HNe6eKCfkk71DSLMY45o9bTwW5tQ9zmxP5rjgudv9pXi:2026-12-31T17:30:00.000Z"
   ],
   "processedCloseIds": [
     "control:6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV:2026-12-27T05:00:00.000Z:close:missing_data:na",
@@ -531,6 +540,7 @@
     "momentum:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-31T10:30:00.000Z:close:stop_loss:1798719540",
     "pullback:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-31T12:00:00.000Z:close:stop_loss:1798719540",
     "pullback:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2026-12-31T14:30:00.000Z:close:stop_loss:1798730280",
-    "pullback:8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8:2026-12-31T09:00:00.000Z:close:stop_loss:1798733340"
+    "pullback:8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8:2026-12-31T09:00:00.000Z:close:stop_loss:1798733340",
+    "pullback:FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC:2026-12-31T01:30:00.000Z:close:stop_loss:1798737120"
   ]
 }
