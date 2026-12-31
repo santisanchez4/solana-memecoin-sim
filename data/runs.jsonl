@@ -128,3 +128,4 @@
 {"windowId":"2026-12-31T07:30:00.000Z","at":"2026-12-31T07:30:45.447Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":19}
 {"windowId":"2026-12-31T08:00:00.000Z","at":"2026-12-31T08:00:40.662Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":18}
 {"windowId":"2026-12-31T08:30:00.000Z","at":"2026-12-31T08:30:40.155Z","opened":[],"closed":["pullback:zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX:2026-12-30T08:00:00.000Z:max_hold"],"skipped":[],"notes":[],"candidates":20}
+{"windowId":"2026-12-31T09:00:00.000Z","at":"2026-12-31T09:00:45.746Z","opened":["pullback:8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8:2026-12-31T09:00:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":16}
