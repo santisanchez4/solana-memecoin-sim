@@ -150,3 +150,4 @@
 {"windowId":"2026-12-31T18:30:00.000Z","at":"2026-12-31T18:30:47.982Z","opened":["buy_pressure:4Ksz6X1bR3rDEFeFL9vZ17pUcbsHfmY1XB2r93AhmM6C:2026-12-31T18:30:00.000Z"],"closed":["buy_pressure:Dr4SV2shW6o4NW7HHEPXzTQ4yWQPxgBTAihTguF5gJCs:2026-12-31T07:00:00.000Z:stop_loss"],"skipped":["pullback SOLC: ya hay una posición abierta en ese token"],"notes":[],"candidates":16}
 {"windowId":"2026-12-31T19:00:00.000Z","at":"2026-12-31T19:00:40.653Z","opened":[],"closed":["pullback:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-31T18:00:00.000Z:take_profit"],"skipped":[],"notes":[],"candidates":16}
 {"windowId":"2026-12-31T19:30:00.000Z","at":"2026-12-31T19:30:43.984Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":15}
+{"windowId":"2026-12-31T20:00:00.000Z","at":"2026-12-31T20:00:42.467Z","opened":["pullback:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-31T20:00:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":14}
