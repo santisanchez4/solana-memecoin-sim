@@ -4,10 +4,10 @@ Dinero ficticio. Cada cartera arranca con 1000 USD. No es asesoramiento financie
 
 | Cartera | Cerrados | Abiertos | P&L bruto | Costos | P&L neto | Win rate | Profit factor | Ganancia prom. | Pérdida prom. | Max DD | Retorno |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| momentum | 22 | 5 | -86.37 USD | 15.69 USD | -102.07 USD | 18.18% | 0.30 | 11.19 USD | -8.16 USD | 9.99% | -8.84% |
-| pullback | 16 | 5 | 34.11 USD | 11.94 USD | 22.17 USD | 43.75% | 1.31 | 13.28 USD | -7.87 USD | 3.82% | 2.86% |
-| buy_pressure | 21 | 5 | -139.66 USD | 13.03 USD | -152.69 USD | 38.10% | 0.23 | 5.84 USD | -15.34 USD | 17.15% | -13.26% |
-| control | 23 | 5 | -78.14 USD | 28.30 USD | -106.44 USD | 30.43% | 0.24 | 4.74 USD | -8.73 USD | 10.46% | -8.55% |
+| momentum | 22 | 5 | -86.37 USD | 15.69 USD | -102.07 USD | 18.18% | 0.30 | 11.19 USD | -8.16 USD | 9.99% | -8.77% |
+| pullback | 16 | 5 | 34.11 USD | 11.94 USD | 22.17 USD | 43.75% | 1.31 | 13.28 USD | -7.87 USD | 3.82% | 3.34% |
+| buy_pressure | 21 | 5 | -139.66 USD | 13.03 USD | -152.69 USD | 38.10% | 0.23 | 5.84 USD | -15.34 USD | 17.15% | -13.90% |
+| control | 23 | 5 | -78.14 USD | 28.30 USD | -106.44 USD | 30.43% | 0.24 | 4.74 USD | -8.73 USD | 10.46% | -8.47% |
 
 ## Comparativa contra el grupo de control
 
