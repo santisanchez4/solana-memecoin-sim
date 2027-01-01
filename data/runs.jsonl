@@ -172,3 +172,4 @@
 {"windowId":"2027-01-01T05:30:00.000Z","at":"2027-01-01T05:30:39.648Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":16}
 {"windowId":"2027-01-01T06:00:00.000Z","at":"2027-01-01T06:00:54.597Z","opened":["control:5oKPr4jaMPmbXpojYAi4BEuAd8D8joxV8FQkwxUKuLqJ:2027-01-01T06:00:00.000Z"],"closed":["control:5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z:2026-12-31T11:00:00.000Z:stop_loss"],"skipped":[],"notes":["GeckoTerminal OHLCV falló para 3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC: HTTP 429 en https://api.geckoterminal.com/api/v2/networks/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC/ohlcv/minute?aggregate=1&limit=1000&currency=usd"],"candidates":19}
 {"windowId":"2027-01-01T06:30:00.000Z","at":"2027-01-01T06:30:39.550Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":18}
+{"windowId":"2027-01-01T07:00:00.000Z","at":"2027-01-01T07:00:39.784Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":16}
