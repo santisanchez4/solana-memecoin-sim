@@ -1447,9 +1447,9 @@
     "openedAt": "2026-12-31T20:30:40.981Z",
     "openedAtMs": 1798749040981,
     "windowId": "2026-12-31T20:30:00.000Z",
-    "lastProcessedCandleTs": 1798835340,
-    "lastPriceUsd": 0.03019197391414922,
-    "lastLiquidityUsd": 2022802.03,
+    "lastProcessedCandleTs": 1798835400,
+    "lastPriceUsd": 0.030020134793945663,
+    "lastLiquidityUsd": 2043745.43,
     "entryCosts": {
       "dexFeeUsd": 0.11346254758364828,
       "slippageUsd": 0.13831440778374615,
@@ -1458,7 +1458,22 @@
       "totalUsd": 0.26377695536739443,
       "source": "jupiter"
     },
-    "status": "open"
+    "status": "closed",
+    "exitMid": 0.030020134793945663,
+    "exitFill": 0.02992874108809779,
+    "closedAt": "2027-01-01T21:00:40.331Z",
+    "closeReason": "max_hold",
+    "exitCosts": {
+      "dexFeeUsd": 0.12449418759230978,
+      "slippageUsd": 0.1516047178159369,
+      "slippageBps": 30.44413573596061,
+      "networkUsd": 0.012,
+      "totalUsd": 0.2880989054082467,
+      "source": "historical_liquidity"
+    },
+    "grossPnlUsd": 4.412656003464596,
+    "costsUsd": 0.5518758607756411,
+    "netPnlUsd": 3.860780142688955
   },
   {
     "id": "control:5oKPr4jaMPmbXpojYAi4BEuAd8D8joxV8FQkwxUKuLqJ:2027-01-01T00:00:00.000Z",
@@ -1555,9 +1570,9 @@
     "openedAt": "2027-01-01T03:00:41.074Z",
     "openedAtMs": 1798772441074,
     "windowId": "2027-01-01T03:00:00.000Z",
-    "lastProcessedCandleTs": 1798835340,
-    "lastPriceUsd": 0.1272569432086991,
-    "lastLiquidityUsd": 3143938.86,
+    "lastProcessedCandleTs": 1798837140,
+    "lastPriceUsd": 0.12260484671859427,
+    "lastLiquidityUsd": 3090101.45,
     "entryCosts": {
       "dexFeeUsd": 0.11044369524083195,
       "slippageUsd": 0.20460999499800805,
@@ -1581,9 +1596,9 @@
     "openedAt": "2027-01-01T04:30:41.074Z",
     "openedAtMs": 1798777841074,
     "windowId": "2027-01-01T04:30:00.000Z",
-    "lastProcessedCandleTs": 1798835340,
-    "lastPriceUsd": 153.86175621817952,
-    "lastLiquidityUsd": 2781842.79,
+    "lastProcessedCandleTs": 1798837140,
+    "lastPriceUsd": 153.18963339205246,
+    "lastLiquidityUsd": 2784042.4,
     "entryCosts": {
       "dexFeeUsd": 0.1104888183833014,
       "slippageUsd": 0.1339868314050619,
@@ -1730,8 +1745,8 @@
     "openedAt": "2027-01-01T15:00:39.056Z",
     "openedAtMs": 1798815639056,
     "windowId": "2027-01-01T15:00:00.000Z",
-    "lastProcessedCandleTs": 1798834260,
-    "lastPriceUsd": 0.003428773144890799,
+    "lastProcessedCandleTs": 1798835520,
+    "lastPriceUsd": 0.0034370142386033905,
     "lastLiquidityUsd": 34157731.97,
     "entryCosts": {
       "dexFeeUsd": 0.10670134212527692,
@@ -1756,15 +1771,41 @@
     "openedAt": "2027-01-01T16:30:43.732Z",
     "openedAtMs": 1798821043732,
     "windowId": "2027-01-01T16:30:00.000Z",
-    "lastProcessedCandleTs": 1798835340,
-    "lastPriceUsd": 0.07955836679730562,
-    "lastLiquidityUsd": 584408.7,
+    "lastProcessedCandleTs": 1798837140,
+    "lastPriceUsd": 0.08005184006570117,
+    "lastLiquidityUsd": 585191.49,
     "entryCosts": {
       "dexFeeUsd": 0.10511531638465851,
       "slippageUsd": 0.1316550959723357,
       "slippageBps": 31.312062908738646,
       "networkUsd": 0.012,
       "totalUsd": 0.24877041235699424,
+      "source": "jupiter"
+    },
+    "status": "open"
+  },
+  {
+    "id": "control:DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p:2027-01-01T21:00:00.000Z",
+    "wallet": "control",
+    "pairAddress": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+    "baseMint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+    "symbol": "SIR",
+    "qty": 18266.446864817233,
+    "sizeUsd": 41.811896873566646,
+    "entryMid": 0.002289,
+    "entryFill": 0.0023194452810425883,
+    "openedAt": "2027-01-01T21:00:40.331Z",
+    "openedAtMs": 1798837240331,
+    "windowId": "2027-01-01T21:00:00.000Z",
+    "lastProcessedCandleTs": 1798837240,
+    "lastPriceUsd": 0.002289,
+    "lastLiquidityUsd": 112669.01,
+    "entryCosts": {
+      "dexFeeUsd": 0.10452974218391661,
+      "slippageUsd": 0.5561271084488684,
+      "slippageBps": 133.00690713232154,
+      "networkUsd": 0.012,
+      "totalUsd": 0.672656850632785,
       "source": "jupiter"
     },
     "status": "open"
