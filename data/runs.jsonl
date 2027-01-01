@@ -175,3 +175,4 @@
 {"windowId":"2027-01-01T07:00:00.000Z","at":"2027-01-01T07:00:39.784Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":16}
 {"windowId":"2027-01-01T07:30:00.000Z","at":"2027-01-01T07:30:40.807Z","opened":[],"closed":[],"skipped":["pullback MAX: ya hay una posición abierta en ese token"],"notes":[],"candidates":15}
 {"windowId":"2027-01-01T08:00:00.000Z","at":"2027-01-01T08:00:43.638Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":15}
+{"windowId":"2027-01-01T08:30:00.000Z","at":"2027-01-01T08:30:41.167Z","opened":["control:4Ksz6X1bR3rDEFeFL9vZ17pUcbsHfmY1XB2r93AhmM6C:2027-01-01T08:30:00.000Z"],"closed":["pullback:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2026-12-31T20:00:00.000Z:stop_loss","control:3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC:2027-01-01T02:30:00.000Z:stop_loss"],"skipped":[],"notes":[],"candidates":15}
