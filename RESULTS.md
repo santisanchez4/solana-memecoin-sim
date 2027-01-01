@@ -4,18 +4,18 @@ Dinero ficticio. Cada cartera arranca con 1000 USD. No es asesoramiento financie
 
 | Cartera | Cerrados | Abiertos | P&L bruto | Costos | P&L neto | Win rate | Profit factor | Ganancia prom. | Pérdida prom. | Max DD | Retorno |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| momentum | 33 | 5 | -78.37 USD | 22.32 USD | -100.70 USD | 27.27% | 0.46 | 9.40 USD | -7.72 USD | 11.07% | -9.68% |
-| pullback | 30 | 4 | -31.87 USD | 23.49 USD | -55.35 USD | 33.33% | 0.67 | 11.32 USD | -8.43 USD | 9.61% | -5.32% |
-| buy_pressure | 33 | 5 | -205.50 USD | 19.34 USD | -224.84 USD | 33.33% | 0.26 | 7.02 USD | -13.73 USD | 22.30% | -21.19% |
-| control | 40 | 5 | -126.51 USD | 38.48 USD | -164.99 USD | 27.50% | 0.38 | 9.23 USD | -9.19 USD | 15.28% | -15.93% |
+| momentum | 34 | 5 | -79.67 USD | 22.90 USD | -102.57 USD | 26.47% | 0.45 | 9.40 USD | -7.49 USD | 11.07% | -9.70% |
+| pullback | 30 | 4 | -31.87 USD | 23.49 USD | -55.35 USD | 33.33% | 0.67 | 11.32 USD | -8.43 USD | 9.61% | -6.03% |
+| buy_pressure | 33 | 5 | -205.50 USD | 19.34 USD | -224.84 USD | 33.33% | 0.26 | 7.02 USD | -13.73 USD | 22.30% | -21.27% |
+| control | 40 | 5 | -126.51 USD | 38.48 USD | -164.99 USD | 27.50% | 0.38 | 9.23 USD | -9.19 USD | 15.36% | -16.02% |
 
 ## Comparativa contra el grupo de control
 
-- `momentum` vs `control`: P&L neto -100.70 vs -164.99 USD (delta 64.29 USD).
+- `momentum` vs `control`: P&L neto -102.57 vs -164.99 USD (delta 62.42 USD).
 - `pullback` vs `control`: P&L neto -55.35 vs -164.99 USD (delta 109.63 USD).
 - `buy_pressure` vs `control`: P&L neto -224.84 vs -164.99 USD (delta -59.85 USD).
 
-> Muestra de 33 trades cerrados en `momentum`: insuficiente para concluir que la estrategia funciona (se requieren al menos 100).
+> Muestra de 34 trades cerrados en `momentum`: insuficiente para concluir que la estrategia funciona (se requieren al menos 100).
 > Muestra de 30 trades cerrados en `pullback`: insuficiente para concluir que la estrategia funciona (se requieren al menos 100).
 > Muestra de 33 trades cerrados en `buy_pressure`: insuficiente para concluir que la estrategia funciona (se requieren al menos 100).
 > Muestra de 40 trades cerrados en `control`: insuficiente para concluir que la estrategia funciona (se requieren al menos 100).
