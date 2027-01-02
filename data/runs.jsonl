@@ -239,3 +239,4 @@
 {"windowId":"2027-01-02T15:00:00.000Z","at":"2027-01-02T15:00:40.388Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":10}
 {"windowId":"2027-01-02T15:30:00.000Z","at":"2027-01-02T15:30:41.693Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":9}
 {"windowId":"2027-01-02T16:00:00.000Z","at":"2027-01-02T16:00:41.051Z","opened":["buy_pressure:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2027-01-02T16:00:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":9}
+{"windowId":"2027-01-02T16:30:00.000Z","at":"2027-01-02T16:30:55.954Z","opened":[],"closed":["buy_pressure:Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw:2027-01-01T16:30:00.000Z:max_hold"],"skipped":["buy_pressure MAX: ya hay una posición abierta en ese token","buy_pressure TROLL: ya hay una posición abierta en ese token"],"notes":[],"candidates":9}
