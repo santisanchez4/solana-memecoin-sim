@@ -232,3 +232,4 @@
 {"windowId":"2027-01-02T11:30:00.000Z","at":"2027-01-02T11:30:40.866Z","opened":["momentum:DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha:2027-01-02T11:30:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":13}
 {"windowId":"2027-01-02T12:00:00.000Z","at":"2027-01-02T12:00:44.482Z","opened":[],"closed":[],"skipped":["momentum BAN: ya hay una posición abierta en ese token"],"notes":[],"candidates":13}
 {"windowId":"2027-01-02T12:30:00.000Z","at":"2027-01-02T12:30:41.611Z","opened":[],"closed":["buy_pressure:CA92awhjSRPdcFATzc8imxMjwvrYb5npeodmSXVMXp3W:2027-01-01T23:00:00.000Z:stop_loss"],"skipped":[],"notes":[],"candidates":12}
+{"windowId":"2027-01-02T13:00:00.000Z","at":"2027-01-02T13:00:45.357Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":14}
