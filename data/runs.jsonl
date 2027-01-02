@@ -238,3 +238,4 @@
 {"windowId":"2027-01-02T14:30:00.000Z","at":"2027-01-02T14:30:40.374Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":11}
 {"windowId":"2027-01-02T15:00:00.000Z","at":"2027-01-02T15:00:40.388Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":10}
 {"windowId":"2027-01-02T15:30:00.000Z","at":"2027-01-02T15:30:41.693Z","opened":[],"closed":[],"skipped":[],"notes":[],"candidates":9}
+{"windowId":"2027-01-02T16:00:00.000Z","at":"2027-01-02T16:00:41.051Z","opened":["buy_pressure:3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ:2027-01-02T16:00:00.000Z"],"closed":[],"skipped":[],"notes":[],"candidates":9}
